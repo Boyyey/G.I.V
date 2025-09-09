@@ -1,0 +1,13 @@
+<svg width="120" height="28" viewBox="0 0 120 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="120" y2="28" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5B9EE3"/>
+      <stop offset="1" stop-color="#22C55E"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="6" width="26" height="16" rx="4" fill="#111A2E" stroke="#1E2A44"/>
+  <path d="M6 18 L13 10 L20 18" stroke="url(#g)" stroke-width="2.5" fill="none"/>
+  <text x="32" y="19" font-family="Segoe UI, Roboto, Arial" font-size="16" fill="#E6EDF7">GIV</text>
+  <text x="60" y="19" font-family="Segoe UI, Roboto, Arial" font-size="12" fill="#9FB3C8">Global Inequality Visualizer</text>
+</svg>
+
